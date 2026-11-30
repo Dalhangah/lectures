@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>안전한 AI 콘텐츠 만들기 | 달항아</title>
+<link rel="stylesheet" href="../assets/deck.css">
+</head>
+<body>
+<header class="top">
+ <div><a class="site-brand" href="../index.html" aria-label="슬기로울 달샘 강의실 홈"><img class="logo" src="../assets/logo.webp" alt=""><b>슬기로울 달샘</b></a><a class="q" href="../instructor/index.html" aria-label="강사 소개">?</a></div>
+ <div class="series" style="display:block">상상플레이 · 6차시<strong>안전한 AI 콘텐츠 만들기</strong></div>
+ <div><button class="menu" type="button" id="menu" aria-label="목차 및 관련 자료" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3.5 6h17m-17 6h17m-17 6h17"/></svg><span>목차 · 자료</span></button></div>
+</header>
+<main class="stage" aria-label="강의 슬라이드"><noscript><p>슬라이드를 넘기려면 브라우저에서 JavaScript를 켜 주세요.</p></noscript>
+ <figure class="frame"><img id="page" src="slides/01.webp" width="1761" height="1256" alt="1쪽 슬라이드: AI로 만드는 콘텐츠 교육" draggable="false"><div id="hotspots"></div></figure>
+ <p id="status" class="sr-only" aria-live="polite"></p>
+</main>
+<footer class="controls">
+ <div id="chapterLabel" class="chapter-label"></div>
+ <div class="nav"><button type="button" id="prev" aria-label="이전 슬라이드">←</button><output id="counter" aria-label="현재 페이지"></output><button type="button" id="next" aria-label="다음 슬라이드">→</button></div>
+ <div class="tools"><button type="button" class="utility" id="full">전체 화면</button></div>
+ <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+</footer>
+<dialog id="drawer" aria-labelledby="drawer-title">
+ <div class="panel-head drawer-head"><h2 id="drawer-title">목차 · 관련 자료</h2><button class="x" aria-label="메뉴 닫기">×</button></div>
+ <div class="drawer-body">
+  <h3>강의 목차</h3><nav id="chapters" aria-label="강의 목차"></nav>
+  <form class="jump" id="jump"><label for="jumpPage">페이지 바로가기</label><input id="jumpPage" type="number" min="1" max="48" inputmode="numeric" required><button>이동</button></form>
+  <article>
+   <h3>저작권 · 법령 공식 자료</h3>
+   <a href="https://library.copyright.or.kr/userInfo.do/10220/contents/7522278" target="_blank" rel="noopener noreferrer">생성형 인공지능 결과물에 의한 저작권 분쟁 예방 안내서 ↗</a>
+   <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031810723" target="_blank" rel="noopener noreferrer">인공지능기본법 제31조 · 인공지능 투명성 확보 의무 ↗</a>
+   <a href="https://law.go.kr/LSW/lsInfoP.do?lsId=002011" target="_blank" rel="noopener noreferrer">표시·광고의 공정화에 관한 법률 ↗</a>
+   <h3>더 읽기</h3>
+   <a href="https://library.copyright.or.kr/library/10150/contents/5869206" target="_blank" rel="noopener noreferrer">한국저작권위원회 · 생성형 AI 저작권 안내서 ↗</a>
+   <p>강의는 교육용이며, 법령의 개정 및 적용 여부는 공식 원문과 개별 사실관계를 확인하세요.</p>
+  </article>
+ </div>
+</dialog>
+<script src="../assets/deck.js" defer></script>
+</body>
+</html>
